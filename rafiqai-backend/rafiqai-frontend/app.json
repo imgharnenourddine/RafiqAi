@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "RafiqAI",
+    "slug": "rafiqai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rafiqai",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "RafiqAI utilise la camera pour scanner les pages de livres.",
+        "NSMicrophoneUsageDescription": "RafiqAI utilise le micro pour comprendre tes commandes vocales."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-camera"
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+# ============================================================
+# FICHIERS D'ENVIRONNEMENT ET SECRETS
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+**/.env
+**/.env.*
+!**/.env.example
+
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+
+# ============================================================
+# NODE.JS / REACT NATIVE / EXPO
+# ============================================================
+
+node_modules/
+**/node_modules/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.npm/
+.yarn/
+.pnpm-store/
+
+# Expo
+.expo/
+.expo-shared/
+**/.expo/
+**/.expo-shared/
+
+dist/
+build/
+web-build/
+coverage/
+
+# Expo Application Services
+.eas/
+
+
+# ============================================================
+# PYTHON / FASTAPI
+# ============================================================
+
+__pycache__/
+**/__pycache__/
+
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Environnements virtuels Python
+venv/
+.venv/
+env/
+ENV/
+**/venv/
+**/.venv/
+
+# Tests et couverture
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Packages Python
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+
+# ============================================================
+# BASES DE DONNÉES ET FICHIERS LOCAUX
+# ============================================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+uploads/
+temp/
+tmp/
+
+
+# ============================================================
+# LOGS
+# ============================================================
+
+*.log
+logs/
+
+expo-final-check.err.log
+expo-final-check.out.log
+
+
+# ============================================================
+# IDE ET ÉDITEURS
+# ============================================================
+
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+
+# ============================================================
+# FICHIERS SYSTÈME
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ============================================================
+# DOCKER — FICHIERS LOCAUX UNIQUEMENT
+# ============================================================
+
+docker-compose.override.yml
+
+
+# ============================================================
+# FICHIERS TEMPORAIRES
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*.cache

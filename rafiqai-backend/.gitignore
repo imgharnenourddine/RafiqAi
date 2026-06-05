@@ -1,0 +1,11 @@
+.env
+.venv
+alembic
+.pytest_cache
+
+.\app\__pycache__
+
+.\rafiqai-frontend\node_modules
+
+
+
